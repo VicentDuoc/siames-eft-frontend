@@ -11,7 +11,8 @@
     "test": "vitest",
     "test:run": "vitest run",
     "test:ui": "vitest --ui",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "test:jasmine": "esbuild jasmine/browser.jsx --bundle --jsx=automatic --outfile=.karma/tests.js && karma start karma.conf.cjs"
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",

@@ -1,13 +1,20 @@
-import react from '@vitejs/plugin-react'
-import { defineConfig } from 'vitest/config'
+import react from "@vitejs/plugin-react";
+import { defineConfig } from "vitest/config";
 
 export default defineConfig({
   plugins: [react()],
-  server: { proxy: { '/api': { target: 'http://127.0.0.1:8080', changeOrigin: true } } },
+  server: {
+    proxy: { "/api": { target: "http://127.0.0.1:8080", changeOrigin: true } },
+  },
   test: {
-    environment: 'jsdom',
-    setupFiles: './src/setupTests.js',
+    environment: "jsdom",
+    setupFiles: "./src/setupTests.js",
     globals: true,
+    coverage: {
+      include: ["src/**/*.{js,jsx}"],
+      exclude: ["src/tests/**", "src/setupTests.js"],
+      reporter: ["text", "html", "json-summary"],
+    },
     css: false,
   },
-})
+});
