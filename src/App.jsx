@@ -535,7 +535,15 @@ export default function App() {
               acompaña desde la primera página.
             </p>
             <h2>Cómo comprar</h2>
-            <video controls playsInline preload="metadata" src="/guia.mp4" />
+            <video
+              controls
+              playsInline
+              preload="metadata"
+              aria-label="Cómo comprar en Siamés"
+            >
+              <source src="/guia.webm" type="video/webm" />
+              <source src="/guia.mp4" type="video/mp4" />
+            </video>
             <p>
               Explora el catálogo, agrega un título, inicia sesión y confirma la
               entrega. Encontrarás el resumen en tu cuenta.
