@@ -159,3 +159,23 @@ it.each([
   open(path);
   expect(await screen.findByRole("heading", { name: title })).toBeVisible();
 });
+it("administrador ve enlaces a los dos contratos independientes", async () => {
+  role = "ADMIN";
+  open("/panel/inicio");
+  for (const [name, port] of [
+    ["Identidad", 8081],
+    ["Tienda", 8080],
+  ])
+    expect(
+      await screen.findByText("Swagger de " + name + " ↗"),
+    ).toHaveAttribute(
+      "href",
+      "http://127.0.0.1:" + port + "/swagger-ui/index.html",
+    );
+});
+it("vendedor no ve herramientas administrativas", async () => {
+  role = "VENDEDOR";
+  open("/panel/products");
+  await screen.findByText(/Stock 1/);
+  expect(screen.queryByText("Comprobar conexión")).toBeNull();
+});

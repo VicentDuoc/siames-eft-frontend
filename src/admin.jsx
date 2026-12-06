@@ -1,3 +1,4 @@
+import Servicios from "./Servicios";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Field, Profile, ProductForm } from "./forms";
@@ -60,6 +61,7 @@ export default function Panel({
       </aside>
       <section>
         <h1>{tabs[section] || "Acceso restringido"}</h1>
+        {section === "inicio" && admin && <Servicios />}
         {section === "inicio" && admin && (
           <div className="box">
             <h3>
