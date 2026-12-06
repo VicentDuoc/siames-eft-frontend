@@ -1,0 +1,343 @@
+:root {
+  --ink: #172e34;
+  --paper: #faf8f2;
+  --gold: #ffd280;
+  --green: #155957;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+.container {
+  max-width: 1220px;
+}
+header,
+footer {
+  background: #fffdf8;
+  border-block: 1px solid #dfded4;
+  padding: 14px 0;
+}
+footer {
+  padding: 32px 0;
+  margin-top: 64px;
+}
+main {
+  padding-top: 26px;
+  min-height: 72vh;
+}
+.line,
+nav,
+.actions,
+.filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+nav {
+  gap: 22px;
+}
+nav,
+.actions {
+  font-weight: 550;
+  font-size: 0.94rem;
+}
+a {
+  color: var(--green);
+  text-underline-offset: 4px;
+}
+nav a,
+.actions a,
+.brand,
+.book a,
+aside a {
+  color: var(--ink);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.brand,
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  letter-spacing: -0.025em;
+}
+.brand {
+  font-size: 1.55rem;
+  font-weight: bold;
+}
+.brand img {
+  width: 55px;
+  margin-right: 9px;
+}
+h1 {
+  font-size: clamp(2rem, 4vw, 3.3rem);
+  margin: 18px 0;
+}
+h2 {
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+}
+h3 {
+  font-size: 1.45rem;
+}
+.hero {
+  background:
+    linear-gradient(90deg, #0b222ef7, #102d3fbb 38%, transparent 85%),
+    url(/paisaje.webp) center 52% / cover;
+  color: white;
+  border-radius: 19px;
+  padding: clamp(30px, 4.6vw, 64px);
+  box-shadow: 0 8px 30px #12243712;
+}
+.hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4.6rem);
+  line-height: 1.02;
+}
+.hero small {
+  color: var(--gold);
+}
+.hero p {
+  margin-bottom: 26px;
+}
+small {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #486563;
+}
+button,
+.cta {
+  display: inline-block;
+  background: var(--green);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 10px 17px;
+  font-weight: 650;
+  text-decoration: none;
+}
+button:hover,
+.cta:hover {
+  filter: brightness(0.9);
+}
+button:disabled {
+  opacity: 0.5;
+}
+.hero .cta {
+  background: var(--gold);
+  color: #142d39;
+  padding: 13px 22px;
+}
+.light {
+  background: #e9efeb;
+  color: var(--ink);
+}
+.heading {
+  margin: 38px 0 18px;
+}
+.shelves {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+.book {
+  display: flex;
+  flex-direction: column;
+}
+.book p {
+  color: #4e6064;
+}
+.book .line {
+  margin-top: auto;
+}
+.book button {
+  font-size: 0.87rem;
+  padding: 8px 12px;
+}
+.book h3 {
+  margin: 6px 0;
+}
+.shelf {
+  background: #e7ece6;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  height: 265px;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+.book:nth-child(4n + 2) .shelf {
+  background: #f1e4d9;
+}
+.book:nth-child(4n + 3) .shelf {
+  background: #e2e9ef;
+}
+.book:nth-child(4n + 4) .shelf {
+  background: #efe8ce;
+}
+.cover {
+  width: 80%;
+  height: 215px;
+  object-fit: contain;
+  filter: drop-shadow(4px 7px 6px #12233244);
+  transition: transform 0.2s;
+}
+.book a:hover .cover {
+  transform: translateY(-4px);
+}
+.detail,
+.panel {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 36px;
+}
+.detail .shelf {
+  height: 450px;
+}
+.detail .cover {
+  height: 380px;
+}
+.panel {
+  grid-template-columns: 190px minmax(0, 1fr);
+}
+aside a {
+  display: block;
+  padding: 12px;
+  border-radius: 8px;
+}
+.selected {
+  background: #d9e8df;
+}
+.box,
+.notice {
+  border: 1px solid #dedfd6;
+  border-radius: 14px;
+  background: white;
+  padding: 22px;
+  margin: 14px 0;
+}
+.narrow {
+  max-width: 660px;
+  margin: 20px auto;
+}
+.notice {
+  position: sticky;
+  top: 6px;
+  z-index: 2;
+  background: #fff1ca;
+}
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+input,
+select,
+textarea {
+  display: block;
+  border: 1px solid #879795;
+  border-radius: 7px;
+  padding: 10px;
+  width: 100%;
+  margin-top: 5px;
+  background: white;
+  color: var(--ink);
+}
+textarea {
+  min-height: 110px;
+}
+label span {
+  color: #a11d2f;
+}
+.filters label {
+  flex: 1;
+  min-width: 200px;
+}
+video,
+.news {
+  width: 100%;
+  border-radius: 12px;
+  margin: 12px 0;
+}
+@media (max-width: 950px) {
+  .shelves {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  nav {
+    order: 3;
+    width: 100%;
+  }
+  .panel {
+    display: block;
+  }
+  aside a {
+    display: inline-block;
+  }
+}
+@media (max-width: 620px) {
+  .detail {
+    display: block;
+  }
+  .shelves {
+    gap: 22px 12px;
+  }
+  .shelf {
+    height: 185px;
+  }
+  .cover {
+    height: 150px;
+  }
+  .book h3 {
+    font-size: 1.13rem;
+  }
+  .hero {
+    background-position: 65% center;
+    background-image:
+      linear-gradient(90deg, #092333eb, #09233380), url(/paisaje.webp);
+  }
+  nav,
+  .actions {
+    gap: 10px;
+    font-size: 0.85rem;
+  }
+  nav {
+    justify-content: flex-start;
+  }
+  .box {
+    padding: 15px;
+  }
+  .brand img {
+    width: 40px;
+  }
+  .detail .shelf {
+    height: 300px;
+  }
+  .detail .cover {
+    height: 255px;
+  }
+  .actions .cta {
+    padding: 8px;
+  }
+}
+@media print {
+  header,
+  footer,
+  button,
+  .noPrint,
+  aside,
+  .notice {
+    display: none !important;
+  }
+  .panel {
+    display: block;
+  }
+}
+.actions .cta {
+  color: white;
+}

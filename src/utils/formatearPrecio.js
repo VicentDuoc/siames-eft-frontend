@@ -1,1 +1,1 @@
-export const formatearPrecio = (valor) => `$${valor.toLocaleString('es-CL')}`
+export const formatearPrecio = (valor) => `$${valor.toLocaleString("es-CL")}`;
