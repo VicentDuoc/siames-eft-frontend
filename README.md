@@ -25,3 +25,5 @@ Las portadas y noticias provienen del caso académico anterior. Las comunas proc
 En Crear cuenta y Nosotros se puede desplegar el tutorial, seguir los pasos escritos o descargar el [video de registro](public/registro.mp4). Se grabó en una copia de demostración con datos de prueba. El tutorial de compra sigue en Nosotros.
 
 El catálogo se consulta en la API. Para añadir Given en MySQL, sigue las instrucciones del [backend](https://github.com/VicentDuoc/siames-eft-backend). Los registros de cada instalación permanecen en su base local.
+
+El tutorial de 1 min 23 s presenta una sesión real de prueba dentro de un navegador simulado. Incluye instrucciones en pantalla y sonidos de interacción. [Subtítulos en español](public/registro.srt).

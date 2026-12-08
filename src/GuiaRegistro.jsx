@@ -1,7 +1,7 @@
 export default function GuiaRegistro() {
   return (
     <details className="guia-registro">
-      <summary>Cómo crear tu cuenta · Video de 1 min 16 s</summary>
+      <summary>Cómo crear tu cuenta · Video de 1 min 23 s</summary>
       <video controls playsInline preload="none" aria-label="Registro paso a paso">
         <source src="/registro.mp4" type="video/mp4" />
       </video>

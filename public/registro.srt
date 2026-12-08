@@ -1,0 +1,108 @@
+1
+00:00:00,000 --> 00:00:03,280
+Abre el navegador y escribe la dirección local de la librería.
+
+2
+00:00:03,280 --> 00:00:06,680
+Crear una cuenta de cliente en Librería Siamés
+
+3
+00:00:06,680 --> 00:00:09,080
+En la portada, selecciona Ingresar.
+
+4
+00:00:09,080 --> 00:00:11,480
+Si es tu primera visita, elige Crear cuenta.
+
+5
+00:00:11,480 --> 00:00:14,080
+Usaremos datos de prueba en una copia local de la tienda.
+
+6
+00:00:14,080 --> 00:00:16,800
+Escribe el RUN con su dígito verificador, sin puntos ni guion.
+
+7
+00:00:16,800 --> 00:00:21,520
+Completa tu nombre y apellido.
+
+8
+00:00:21,520 --> 00:00:26,000
+Usa un correo de Gmail, Duoc o Profesor Duoc.
+
+9
+00:00:26,000 --> 00:00:28,000
+La fecha de nacimiento es opcional.
+
+10
+00:00:28,000 --> 00:00:31,000
+Elige tu región para cargar las comunas disponibles.
+
+11
+00:00:31,000 --> 00:00:33,000
+Selecciona tu comuna. En este ejemplo usamos Paine.
+
+12
+00:00:33,000 --> 00:00:36,520
+Ingresa la dirección.
+
+13
+00:00:36,520 --> 00:00:39,240
+Crea una contraseña de 8 a 10 caracteres.
+
+14
+00:00:39,240 --> 00:00:44,160
+Si las contraseñas son distintas, el formulario muestra un aviso.
+
+15
+00:00:44,160 --> 00:00:46,880
+Repite la misma contraseña para corregir el error.
+
+16
+00:00:46,880 --> 00:00:49,280
+Pulsa Registrarme para guardar la cuenta.
+
+17
+00:00:49,280 --> 00:00:53,280
+La tienda confirma el registro. Ahora puedes iniciar sesión.
+
+18
+00:00:53,280 --> 00:00:57,760
+Escribe el correo que acabas de registrar.
+
+19
+00:00:57,760 --> 00:01:00,480
+Ingresa tu contraseña.
+
+20
+00:01:00,480 --> 00:01:02,880
+Selecciona Entrar.
+
+21
+00:01:02,880 --> 00:01:07,280
+En Mi cuenta aparecen el correo y el perfil CLIENTE.
+
+22
+00:01:07,280 --> 00:01:10,280
+Al actualizar la página, la sesión sigue activa.
+
+23
+00:01:10,280 --> 00:01:12,680
+Ya puedes explorar el catálogo con tu nueva cuenta.
+
+24
+00:01:12,680 --> 00:01:13,680
+Busca un título en el catálogo.
+
+25
+00:01:13,680 --> 00:01:17,680
+Buscamos Given, tomo 1, en el catálogo de demostración.
+
+26
+00:01:17,680 --> 00:01:18,960
+Abre la ficha para consultar el precio y las existencias.
+
+27
+00:01:18,960 --> 00:01:22,960
+Registro completado. Desde la ficha puedes agregar el manga al carrito.
+
