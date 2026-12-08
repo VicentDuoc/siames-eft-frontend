@@ -341,3 +341,14 @@ video,
 .actions .cta {
   color: white;
 }
+
+.guia-registro {
+  margin: 1rem 0;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  background: #e7f1ec;
+  color: #103939;
+}
+.guia-registro summary { cursor: pointer; font-weight: 700; }
+.guia-registro video { aspect-ratio: 16 / 9; background: #103939; }
+.guia-registro li { margin-bottom: 0.4rem; }

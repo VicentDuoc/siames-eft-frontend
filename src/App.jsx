@@ -1,3 +1,4 @@
+import GuiaRegistro from "./GuiaRegistro";
 import { useState, useEffect, useCallback } from "react";
 import { Link, useLocation, useNavigate, Navigate } from "react-router-dom";
 import "bootstrap/dist/css/bootstrap.min.css";
@@ -303,6 +304,7 @@ export default function App() {
             })}
           >
             <h1>Crear cuenta</h1>
+            <GuiaRegistro />
             <p>Usa un correo Gmail, Duoc o Profesor Duoc.</p>
             <Profile />
             <button>Registrarme</button>
@@ -534,6 +536,7 @@ export default function App() {
               para quienes disfrutan una buena historia. Nuestro gato lector te
               acompaña desde la primera página.
             </p>
+            <GuiaRegistro />
             <h2>Cómo comprar</h2>
             <video
               controls

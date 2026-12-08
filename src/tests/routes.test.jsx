@@ -179,3 +179,12 @@ it("vendedor no ve herramientas administrativas", async () => {
   await screen.findByText(/Stock 1/);
   expect(screen.queryByText("Comprobar conexión")).toBeNull();
 });
+
+it.each(["/registro", "/nosotros"])("ofrece el tutorial de registro en %s", async (path) => {
+  open(path);
+  fireEvent.click(await screen.findByText(/Cómo crear tu cuenta/));
+  const video = screen.getByLabelText("Registro paso a paso");
+  expect(video).toHaveAttribute("controls");
+  expect(video.querySelector("source")).toHaveAttribute("src", "/registro.mp4");
+  expect(screen.getByRole("link", { name: /Descargar el tutorial/ })).toHaveAttribute("href", "/registro.mp4");
+});

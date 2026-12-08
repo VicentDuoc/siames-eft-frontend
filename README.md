@@ -20,3 +20,8 @@ Abre http://127.0.0.1:5173/. Vite reenvía /api a Tienda y esta deriva las rutas
 App.jsx coordina rutas, carrito y compra. shop.jsx recibe productos por props. forms.jsx valida entradas y filtra comunas. admin.jsx muestra las funciones del perfil. Servicios.jsx consulta la disponibilidad de cada API. api.js envía JSON y renueva el JWT. Solo las cantidades del carrito se guardan en localStorage. El servidor comprueba precios y permisos.
 
 Las portadas y noticias provienen del caso académico anterior. Las comunas proceden del Anexo 2. El pago es simulado. Usa datos ficticios.
+
+## Registro de cliente
+En Crear cuenta y Nosotros se puede desplegar el tutorial, seguir los pasos escritos o descargar el [video de registro](public/registro.mp4). Se grabó en una copia de demostración con datos de prueba. El tutorial de compra sigue en Nosotros.
+
+El catálogo se consulta en la API. Para añadir Given en MySQL, sigue las instrucciones del [backend](https://github.com/VicentDuoc/siames-eft-backend). Los registros de cada instalación permanecen en su base local.
